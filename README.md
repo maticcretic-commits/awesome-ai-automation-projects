@@ -58,6 +58,7 @@
 - **[PipedreamHQ/pipedream](https://github.com/PipedreamHQ/pipedream)** — Connect APIs, remarkably fast. Free for developers. (⭐ 11.7k)
 - **[triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev)** — Trigger.dev – build and deploy durable AI agents and workflows (⭐ 16.4k)
 - **[inngest/inngest](https://github.com/inngest/inngest)** — The leading workflow orchestration platform. Run stateful step functions and AI workflows on serverless, servers, or the edge. (⭐ 5.9k)
+- **[neomundi-io/n8n-nodes-neomundi](https://github.com/neomundi-io/n8n-nodes-neomundi)** — Compare observations across n8n agent missions, with a local two-pass example for pinpointing changes in reported token usage.
 
 ## RAG & Knowledge
 
